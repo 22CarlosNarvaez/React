@@ -820,5 +820,5 @@ Este proyecto representa la aplicación práctica de conocimientos relacionados 
   <br />
   <em>La ciencia, la tecnología y la innovación como motores de transformación.</em>
   <br /><br />
-  Desarrollado por <strong>Carlos Andres Castro Jaramillo</strong>.
+  Desarrollado por <strong>Carlos Arturo Narvaez Zambrano</strong>.
 </p>
